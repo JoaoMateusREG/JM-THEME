@@ -1,0 +1,39 @@
+<idea-plugin>
+  <id>com.joaomateusreg.jmtheme</id>
+  <name>JM Dark Theme</name>
+  <version>0.0.3</version>
+  <vendor url="https://github.com/JoaoMateusREG/JM-THEME">JoaoMateusREG</vendor>
+
+  <description><![CDATA[
+    <p>A collection of dark, light, and color-accent JetBrains IDE themes made by JoaoMateusREG</p>
+    <p>Includes 10 handcrafted Islands UI themes and matching editor color schemes:</p>
+    <ul>
+      <li><b>JM Dark Base</b> (Dark)</li>
+      <li><b>JM Dark OLED</b> (Dark)</li>
+      <li><b>JM Dark Ocean</b> (Dark)</li>
+      <li><b>JM Dark Emerald</b> (Dark)</li>
+      <li><b>JM Dark Violet</b> (Dark)</li>
+      <li><b>JM Dark Rose</b> (Dark)</li>
+      <li><b>JM Dark Amber</b> (Dark)</li>
+      <li><b>JM Light Base</b> (Light)</li>
+      <li><b>JM Light Warm</b> (Light)</li>
+      <li><b>JM Light Violet</b> (Light)</li>
+    </ul>
+  ]]></description>
+
+  <idea-version since-build="253" />
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="jm-dark-base" path="/themes/jm-dark-base.theme.json" />
+    <themeProvider id="jm-dark-oled" path="/themes/jm-dark-oled.theme.json" />
+    <themeProvider id="jm-dark-ocean" path="/themes/jm-dark-ocean.theme.json" />
+    <themeProvider id="jm-dark-emerald" path="/themes/jm-dark-emerald.theme.json" />
+    <themeProvider id="jm-dark-violet" path="/themes/jm-dark-violet.theme.json" />
+    <themeProvider id="jm-dark-rose" path="/themes/jm-dark-rose.theme.json" />
+    <themeProvider id="jm-dark-amber" path="/themes/jm-dark-amber.theme.json" />
+    <themeProvider id="jm-light-base" path="/themes/jm-light-base.theme.json" />
+    <themeProvider id="jm-light-warm" path="/themes/jm-light-warm.theme.json" />
+    <themeProvider id="jm-light-violet" path="/themes/jm-light-violet.theme.json" />
+  </extensions>
+</idea-plugin>

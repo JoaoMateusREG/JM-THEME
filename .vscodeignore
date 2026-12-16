@@ -2,6 +2,7 @@
 .github/**
 node_modules/**
 scripts/**
+intellij/**
 examples/**
 preview.html
 .DS_Store

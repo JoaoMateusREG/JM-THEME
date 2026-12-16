@@ -52,9 +52,22 @@ A collection of dark, light, and color-accent VS Code themes made by JoaoMateusR
 
 ## Installation
 
+### VS Code
+
 1. Install theme from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=JoaoMateusREG.jm-dark-theme)
 2. Go to **File > Preferences > Color Theme** (`Ctrl+K Ctrl+T`)
 3. Select **JM Dark Theme** or any of its variations
+
+### IntelliJ IDEA / JetBrains IDEs (2025.3+)
+
+1. Generate the IntelliJ plugin package:
+   ```bash
+   npm run intellij:package
+   ```
+   This generates the theme resources in `intellij/resources/` and packages `dist/jm-theme-intellij-<version>.zip` (and `.jar`).
+2. In IntelliJ IDEA, open **Settings > Plugins** (`Ctrl+Alt+S`), click the gear icon (⚙️), and select **Install Plugin from Disk...**
+3. Select `dist/jm-theme-intellij-0.0.3.zip` (or `.jar`) and restart the IDE if prompted.
+4. Go to **Settings > Appearance & Behavior > Appearance > Theme** and select any of the **JM Dark** or **JM Light** variations.
 
 ---
 

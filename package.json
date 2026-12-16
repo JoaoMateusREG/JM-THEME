@@ -87,6 +87,8 @@
     "preview": "node scripts/generate-preview.js",
     "preview:images": "node scripts/generate-preview.js --images",
     "watch:preview": "node --watch themes --watch scripts/generate-preview.js scripts/generate-preview.js",
+    "intellij:build": "node scripts/build-intellij.js",
+    "intellij:package": "node scripts/build-intellij.js --package",
     "package": "vsce package",
     "package:local": "vsce package --no-rewrite-relative-links",
     "publish": "vsce publish"
