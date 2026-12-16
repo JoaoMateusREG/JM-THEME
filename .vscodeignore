@@ -1,0 +1,9 @@
+.vscode/**
+.github/**
+node_modules/**
+scripts/**
+examples/**
+preview.html
+.DS_Store
+.gitignore
+**/*.vsix

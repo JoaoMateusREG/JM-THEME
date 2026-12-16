@@ -1,7 +1,7 @@
 {
   "name": "jm-dark-theme",
-  "description": "A dark theme made by JoaoMateusREG",
-  "version": "0.0.2",
+  "description": "A collection of dark, light, and color-accent VS Code themes made by JoaoMateusREG",
+  "version": "0.0.3",
   "displayName": "JM Dark Theme",
   "icon": "assets/logo.png",
   "publisher": "JoaoMateusREG",
@@ -13,7 +13,15 @@
     "jm-dark-theme",
     "JoaoMateusREG",
     "theme",
-    "dark"
+    "themes",
+    "dark",
+    "light",
+    "oled",
+    "ocean",
+    "emerald",
+    "violet",
+    "rose",
+    "amber"
   ],
   "engines": {
     "vscode": "^1.60.0"
@@ -24,14 +32,63 @@
   "contributes": {
     "themes": [
       {
-        "label": "JM Dark Theme",
+        "label": "JM Dark Base",
         "uiTheme": "vs-dark",
-        "path": "./jm-dark-theme.json"
+        "path": "./themes/jm-dark-base.json"
+      },
+      {
+        "label": "JM Dark OLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-oled.json"
+      },
+      {
+        "label": "JM Dark Ocean",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-ocean.json"
+      },
+      {
+        "label": "JM Dark Emerald",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-emerald.json"
+      },
+      {
+        "label": "JM Dark Violet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-violet.json"
+      },
+      {
+        "label": "JM Dark Rose",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-rose.json"
+      },
+      {
+        "label": "JM Dark Amber",
+        "uiTheme": "vs-dark",
+        "path": "./themes/jm-dark-amber.json"
+      },
+      {
+        "label": "JM Light Base",
+        "uiTheme": "vs",
+        "path": "./themes/jm-light-base.json"
+      },
+      {
+        "label": "JM Light Warm",
+        "uiTheme": "vs",
+        "path": "./themes/jm-light-warm.json"
+      },
+      {
+        "label": "JM Light Violet",
+        "uiTheme": "vs",
+        "path": "./themes/jm-light-violet.json"
       }
     ]
   },
   "scripts": {
+    "preview": "node scripts/generate-preview.js",
+    "preview:images": "node scripts/generate-preview.js --images",
+    "watch:preview": "node --watch themes --watch scripts/generate-preview.js scripts/generate-preview.js",
     "package": "vsce package",
+    "package:local": "vsce package --no-rewrite-relative-links",
     "publish": "vsce publish"
   },
   "license": "MIT",
